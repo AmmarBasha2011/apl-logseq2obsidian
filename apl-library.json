@@ -1,0 +1,20 @@
+{
+  "name": "logseq2obsidian",
+  "package": "logseq2obsidian",
+  "version": "1.0.0",
+  "title": "مكتبة logseq2obsidian للغة APL",
+  "description": "مكتبة src للغة APL. كلمات عربية للغة APL تلف حزمة src.",
+  "entry": "logseq2obsidian_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "logseq2obsidian"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "logseq2obsidian"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-logseq2obsidian"
+}
